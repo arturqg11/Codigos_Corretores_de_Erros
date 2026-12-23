@@ -88,4 +88,18 @@ def distancia_min(
 
     return min(distancias)
 
-print(gerar_codigo(['0','1',], 3, 4))
+def detec_correc(
+    codigo: list
+)-> tuple:
+
+    """
+    Recebe um código(lista de str). 
+    Retorna uma tupla(capacidade de detecção, capacidade de correção) 
+    """
+
+    d = Utils.distancia_min(codigo)
+    detec = d - 1
+
+    k = math.floor(detec / 2)
+
+    return (detec, k)
