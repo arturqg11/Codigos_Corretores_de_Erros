@@ -1,4 +1,5 @@
 import random
+import math
 
 def gerar_elemento(
     alfabeto: list,
@@ -97,7 +98,7 @@ def detec_correc(
     Retorna uma tupla(capacidade de detecção, capacidade de correção) 
     """
 
-    d = Utils.distancia_min(codigo)
+    d = distancia_min(codigo)
     detec = d - 1
 
     k = math.floor(detec / 2)
